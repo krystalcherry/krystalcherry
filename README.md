@@ -1,6 +1,6 @@
 # 👩🏾‍💻 Hi, I'm Krystal 🍒
 
-### Application & Software Support Professional
+### IT Procurement | Business Systems & Application Support
 
 
 ## 👩🏾‍💻 About Me
@@ -58,7 +58,13 @@ I build hands-on projects focused on application support, troubleshooting, root-
 
 ## 🔧 Featured Projects
 
-### 📦 Order-to-Cash Application Support Case Study
+### 📊 Open Order Exception Tracker
+
+**Google Sheets | Apps Script | Procurement Operations | Data Validation**
+
+An AI-assisted Google Sheets and Apps Script tool that flags past-due POs, unconfirmed lines, and quantity/price mismatches, complete with a vendor summary report.
+
+➡️ [View the Project](https://github.com/krystalcherry/open-order-exception-tracker)
 
 **Application Support | Incident Investigation | Root-Cause Analysis | Troubleshooting**
 
