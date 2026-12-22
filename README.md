@@ -95,7 +95,7 @@ Hands-on labs exploring networking and security concepts using tools such as Cis
 
 ## 🤝 Connect With Me
 
-I'm currently exploring opportunities in **Application Support, Software Support, SaaS Support, and Business Systems Support**.
+I'm currently exploring opportunities in **IT Procurement, Business Systems Support, and Application/SaaS Support**, combining 10+ years of ERP operations with hands-on non-technical troubleshooting.
 
 * 💼 [LinkedIn](https://www.linkedin.com/in/krystalcherry-9to5/)
 * 💻 [GitHub](https://github.com/krystalcherry)
