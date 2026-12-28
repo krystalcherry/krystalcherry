@@ -2,7 +2,6 @@
 
 ### IT Procurement | Business Systems & Application Support
 
-
 ## 👩🏾‍💻 About Me
 
 I'm an Application and Software Support professional with experience supporting business processes, enterprise applications, and high-volume operations.
@@ -11,50 +10,49 @@ I enjoy troubleshooting problems, finding patterns, and figuring out the "why" b
 
 I build hands-on projects focused on application support, troubleshooting, root-cause analysis, documentation, and business systems.
 
-
 ## 🛠️ What I Work With
 
 **Application & Business Systems**
 
-* SAP
-* e-automate
-* ERP workflows
-* Order-to-cash processes
-* Account & approval workflows
-* Data verification and transactional accuracy
+- SAP
+- e-automate
+- ERP workflows
+- Order-to-cash processes
+- Account & approval workflows
+- Data verification and transactional accuracy
 
 **Support & Troubleshooting**
 
-* Application troubleshooting
-* Issue investigation
-* Root-cause analysis
-* Error pattern identification
-* Data validation
-* Incident documentation
-* SOPs and troubleshooting procedures
+- Application troubleshooting
+- Issue investigation
+- Root-cause analysis
+- Error pattern identification
+- Data validation
+- Incident documentation
+- SOPs and troubleshooting procedures
 
 **Professional Tools & Platforms**
 
-* Microsoft 365
-* Microsoft Teams
-* Webex
-* SharePoint
+- Microsoft 365
+- Microsoft Teams
+- Webex
+- SharePoint
 
 **Hands-On Labs & Self-Directed Learning**
 
-* Jira
-* Zendesk
-* osTicket
-* Wireshark
-* Cisco Packet Tracer
+- Microsoft Entra ID
+- Jira
+- Zendesk
+- osTicket
+- Wireshark
+- Cisco Packet Tracer
 
 **Currently Building**
 
-* Application Support
-* Business Systems Support
-* SaaS & Software Support
-* Troubleshooting & Root-Cause Analysis
-
+- Application Support
+- Business Systems Support
+- SaaS & Software Support
+- Troubleshooting & Root-Cause Analysis
 
 ## 🔧 Featured Projects
 
@@ -65,6 +63,7 @@ I build hands-on projects focused on application support, troubleshooting, root-
 Hands-on self-directed lab exploring identity lifecycle management in Microsoft Entra ID, including how user access is managed as people join, move within, and leave an organization.
 
 **Skills demonstrated:**
+
 - User account provisioning and deprovisioning
 - Group-based access management
 - Joiner, mover, and leaver workflows
@@ -78,7 +77,9 @@ Hands-on self-directed lab exploring identity lifecycle management in Microsoft 
 
 An AI-assisted Google Sheets and Apps Script tool that flags past-due POs, unconfirmed lines, and quantity/price mismatches, complete with a vendor summary report.
 
-➡️ [View the Project](https://github.com/krystalcherry/open-order-exception-tracker)
+➡️ [**View the Project**](https://github.com/krystalcherry/open-order-exception-tracker)
+
+### 📦 Order-to-Cash Application Support Case Study
 
 **Application Support | Incident Investigation | Root-Cause Analysis | Troubleshooting**
 
@@ -86,15 +87,15 @@ A fictional application-support case study demonstrating how to investigate orde
 
 **Skills demonstrated:**
 
-* Incident investigation
-* Root-cause analysis
-* Data validation
-* Error pattern recognition
-* Business-process troubleshooting
-* Troubleshooting documentation
-* Knowledge-base development
+- Incident investigation
+- Root-cause analysis
+- Data validation
+- Error pattern recognition
+- Business-process troubleshooting
+- Troubleshooting documentation
+- Knowledge-base development
 
-➡️ **[View the Project](https://github.com/krystalcherry/order-to-cash-application-support)**
+➡️ [**View the Project**](https://github.com/krystalcherry/order-to-cash-application-support)
 
 ### 🎫 osTicket Help Desk Lab
 
@@ -102,7 +103,7 @@ A fictional application-support case study demonstrating how to investigate orde
 
 Hands-on self-directed lab exploring help desk ticketing workflows, issue documentation, and support processes using osTicket.
 
-➡️ **[View the Project](https://github.com/krystalcherry/osticket-prereqs)**
+➡️ [**View the Project**](https://github.com/krystalcherry/osticket-prereqs)
 
 ### 🌐 Networking & Security Labs
 
@@ -110,14 +111,11 @@ Hands-on self-directed lab exploring help desk ticketing workflows, issue docume
 
 Hands-on labs exploring networking and security concepts using tools such as Cisco Packet Tracer and Wireshark.
 
-➡️ **[View the Project](https://github.com/krystalcherry/azure-network-protocols)**
-
+➡️ [**View the Project**](https://github.com/krystalcherry/azure-network-protocols)
 
 ## 🤝 Connect With Me
 
-I'm currently exploring opportunities in **IT Procurement, Business Systems Support, and Application/SaaS Support**, combining 10+ years of ERP operations with hands-on non-technical troubleshooting.
+I'm currently exploring opportunities in **IT Procurement, Business Systems Support, and Application/SaaS Support**, combining 10+ years of ERP operations with hands-on technical troubleshooting.
 
-* 💼 [LinkedIn](https://www.linkedin.com/in/krystalcherry-9to5/)
-* 💻 [GitHub](https://github.com/krystalcherry)
-
-
+- 💼 [LinkedIn](https://www.linkedin.com/in/krystalcherry-9to5/)
+- 💻 [GitHub](https://github.com/krystalcherry)
