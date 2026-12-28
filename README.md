@@ -58,6 +58,20 @@ I build hands-on projects focused on application support, troubleshooting, root-
 
 ## 🔧 Featured Projects
 
+### 🔐 Entra ID Identity Lifecycle Lab
+
+**Identity & Access Management | Microsoft Entra ID | User Lifecycle | Documentation**
+
+Hands-on self-directed lab exploring identity lifecycle management in Microsoft Entra ID, including how user access is managed as people join, move within, and leave an organization.
+
+**Skills demonstrated:**
+- User account provisioning and deprovisioning
+- Group-based access management
+- Joiner, mover, and leaver workflows
+- Process documentation
+
+➡️ [**View the Project**](https://github.com/krystalcherry/entra-id-identity-lifecycle-lab)
+
 ### 📊 Open Order Exception Tracker
 
 **Google Sheets | Apps Script | Procurement Operations | Data Validation**
