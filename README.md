@@ -4,7 +4,7 @@
 
 ## 👩🏾‍💻 About Me
 
-I'm an Application and Software Support professional with experience supporting business processes, enterprise applications, and high-volume operations.
+I'm a procurement and operations professional with experience supporting business processes in enterprise applications and high-volume operations.
 
 I enjoy troubleshooting problems, finding patterns, and figuring out the "why" behind an issue—not just following a checklist to fix it. My background in procurement, customer support, and enterprise applications gives me a strong understanding of both the technology and the business processes behind it.
 
@@ -115,7 +115,7 @@ Hands-on labs exploring networking and security concepts using tools such as Cis
 
 ## 🤝 Connect With Me
 
-I'm currently exploring opportunities in **IT Procurement, Business Systems Support, and Application/SaaS Support**, combining 10+ years of ERP operations with hands-on technical troubleshooting.
+I'm currently exploring opportunities in **IT Procurement, Business Systems Support, and Application/SaaS Support**, bringing 10+ years of ERP operations experience, including first-line troubleshooting of failed orders and escalation to IT.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/krystalcherry-9to5/)
 - 💻 [GitHub](https://github.com/krystalcherry)
